@@ -1,5 +1,8 @@
 # Dictionary Benchmark
-
+# Student infromation:
+- Jesus Longares
+- Id: 008685606
+- 
 ## Structure
 
 - `src/`: Contains `Dictionary` interface and `UnsortedVectorDict` implementation.
