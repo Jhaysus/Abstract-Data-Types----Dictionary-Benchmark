@@ -62,8 +62,8 @@ int main() {
 
     std::vector<int> sizeV = {5000, 500000};
     for (auto N : sizeV) {
-            // benchmark(new UnsortedVectorDict(), "Unsorted Vector", N, csv);
-            // benchmark(new SortedVectorDict(), "Sorted Vector", N, csv);
+            benchmark(new UnsortedVectorDict(), "Unsorted Vector", N, csv);
+            benchmark(new SortedVectorDict(), "Sorted Vector", N, csv);
             benchmark(new UnsortedLinkedListDict(), "Unsorted Linked List", N, csv);
             benchmark(new SortedLinkedListDict(), "Sorted Linked List", N, csv);
     }
